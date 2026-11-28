@@ -11,6 +11,10 @@ permissions:
 jobs:
   checks:
     runs-on: ubuntu-latest
+    env:
+      # `uv run` would otherwise re-sync to the default groups and pull in the training-only
+      # group this job deliberately skips.
+      UV_NO_SYNC: "1"
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
