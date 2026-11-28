@@ -1,0 +1,12 @@
+{
+  "model_version": "helmet-vgg16-cam-v1",
+  "onnx_sha256": "b748aa1bea03e0a5f047eeed6cd4a8c2ef797b64bfb673fda23d60e8eb72a0c4",
+  "onnx_bytes": 58868795,
+  "threshold": 0.31,
+  "image_size": 112,
+  "labels": [
+    "Hard hat",
+    "No hard hat"
+  ],
+  "chosen": "VGG16 transfer + augmentation"
+}

@@ -1,0 +1,134 @@
+{
+  "model_version": "helmet-vgg16-cam-v1",
+  "dataset": {
+    "name": "Hard Hat Workers (Voxel51/hard-hat-detection)",
+    "revision": "d11e7d6b69ba1a22422db3230c0415d39a699d7c",
+    "license": "CC0 1.0",
+    "photos": 5000,
+    "crops": 24494,
+    "no_hard_hat_share": 0.2343,
+    "splits": {
+      "train": 17308,
+      "val": 3539,
+      "test": 3647
+    },
+    "split_photos": {
+      "train": 3498,
+      "val": 750,
+      "test": 750
+    }
+  },
+  "chosen": "VGG16 transfer + augmentation",
+  "threshold": 0.31,
+  "recall_target": 0.9,
+  "test": {
+    "accuracy": 0.9284,
+    "recall": 0.9047,
+    "precision": 0.7929,
+    "f1": 0.8451,
+    "weighted_recall": 0.9284,
+    "pr_auc": 0.9322,
+    "roc_auc": 0.9763
+  },
+  "test_at_0_5": {
+    "accuracy": 0.9369,
+    "recall": 0.8234,
+    "precision": 0.8769,
+    "f1": 0.8493,
+    "weighted_recall": 0.9369,
+    "pr_auc": 0.9322,
+    "roc_auc": 0.9763
+  },
+  "always_hard_hat": {
+    "accuracy": 0.7842,
+    "weighted_recall": 0.7842,
+    "recall": 0.0
+  },
+  "comparison": {
+    "Small CNN (from scratch)": {
+      "val_pr_auc": 0.9519,
+      "threshold": 0.39,
+      "accuracy": 0.9298,
+      "recall": 0.8691,
+      "precision": 0.8172,
+      "f1": 0.8424,
+      "weighted_recall": 0.9298,
+      "pr_auc": 0.9265,
+      "roc_auc": 0.9716
+    },
+    "VGG16 transfer": {
+      "val_pr_auc": 0.9481,
+      "threshold": 0.3,
+      "accuracy": 0.9249,
+      "recall": 0.9098,
+      "precision": 0.7791,
+      "f1": 0.8394,
+      "weighted_recall": 0.9249,
+      "pr_auc": 0.9297,
+      "roc_auc": 0.9751
+    },
+    "VGG16 transfer + augmentation": {
+      "val_pr_auc": 0.9508,
+      "threshold": 0.31,
+      "accuracy": 0.9284,
+      "recall": 0.9047,
+      "precision": 0.7929,
+      "f1": 0.8451,
+      "weighted_recall": 0.9284,
+      "pr_auc": 0.9322,
+      "roc_auc": 0.9763
+    }
+  },
+  "recall_by_head_size": [
+    {
+      "label": "12\u201324 px",
+      "value": 0.8865,
+      "n": 229
+    },
+    {
+      "label": "24\u201348 px",
+      "value": 0.9186,
+      "n": 442
+    },
+    {
+      "label": "48+ px",
+      "value": 0.8879,
+      "n": 116
+    }
+  ],
+  "scratch_history": [
+    {
+      "epoch": 1,
+      "val_pr_auc": 0.678
+    },
+    {
+      "epoch": 2,
+      "val_pr_auc": 0.7208
+    },
+    {
+      "epoch": 3,
+      "val_pr_auc": 0.9009
+    },
+    {
+      "epoch": 4,
+      "val_pr_auc": 0.9169
+    },
+    {
+      "epoch": 5,
+      "val_pr_auc": 0.9397
+    },
+    {
+      "epoch": 6,
+      "val_pr_auc": 0.9291
+    },
+    {
+      "epoch": 7,
+      "val_pr_auc": 0.9483
+    },
+    {
+      "epoch": 8,
+      "val_pr_auc": 0.9519
+    }
+  ],
+  "onnx_max_abs_diff": 5.012249006397518e-07
+}
