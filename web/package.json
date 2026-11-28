@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@srikarbolleddu/ml-demo-kit": "https://github.com/srikarbolleddu/ml-demo-kit/releases/download/v0.2.0/srikarbolleddu-ml-demo-kit-0.2.0.tgz",
+    "@srikarbolleddu/ml-demo-kit": "https://github.com/srikarbolleddu/ml-demo-kit/releases/download/v0.2.1/srikarbolleddu-ml-demo-kit-0.2.1.tgz",
     "react": "^19.2.8",
     "react-dom": "^19.2.8"
   },

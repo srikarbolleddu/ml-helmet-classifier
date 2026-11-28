@@ -628,6 +628,7 @@
    "threshold": 0.31,
    "positive": false,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "Hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -713,6 +714,7 @@
    "threshold": 0.31,
    "positive": false,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "Hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -798,6 +800,7 @@
    "threshold": 0.31,
    "positive": false,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "Hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -883,6 +886,7 @@
    "threshold": 0.31,
    "positive": true,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "No hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -968,6 +972,7 @@
    "threshold": 0.31,
    "positive": true,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "No hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -1053,6 +1058,7 @@
    "threshold": 0.31,
    "positive": true,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "No hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -1138,6 +1144,7 @@
    "threshold": 0.31,
    "positive": false,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "Hard hat",
    "explanation": {
     "kind": "heatmap",
@@ -1223,6 +1230,7 @@
    "threshold": 0.31,
    "positive": true,
    "positive_label": "no hard hat",
+   "positive_is_bad": true,
    "outcome": "No hard hat",
    "explanation": {
     "kind": "heatmap",

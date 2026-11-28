@@ -39,6 +39,7 @@ class PredictionOutput(BaseModel):
     threshold: float
     positive: bool
     positive_label: str
+    positive_is_bad: bool
     outcome: str
     explanation: Explanation
     model_version: str

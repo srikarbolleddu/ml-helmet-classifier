@@ -46,6 +46,7 @@ class HelmetModel:
             "threshold": self.threshold,
             "positive": positive,
             "positive_label": "no hard hat",
+            "positive_is_bad": True,  # a flagged worker is the warning case
             "outcome": LABELS[1] if positive else LABELS[0],
             "explanation": {
                 "kind": "heatmap",
